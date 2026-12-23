@@ -2871,6 +2871,10 @@ class Resolver:
             bare_12h = spoken_hour is not None
             if spoken_hour is None:
                 spoken_hour = hour
+            if (self.spec.conventions.meridiem_on_result
+                    and spoken_hour != hour and 0 <= hour <= 12):
+                hour = hour or 12
+                spoken_hour = hour
             if meridiem.text in self.spec.night_meridiems:
                 # NIGHT is a daypart BAND that crosses midnight, not a uniform +12 PM
                 # shift. The AM/PM cut at 5|6 follows Arabic usage, where ليل covers

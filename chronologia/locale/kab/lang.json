@@ -30,7 +30,7 @@
         "at? CLOCK MERIDIEM? ZONE?",
         "CLOCK MERIDIEM? ZONE?",
         "at? HOUR CLOCKDIR FRACTION MERIDIEM? ZONE?",
-        "at? HOUR CLOCKDIR MINUTE MERIDIEM? ZONE?",
+        "at? HOUR CLOCKDIR MINUTE MERIDIEM? ZONE?", "at? HOUR CLOCKDIR CLOCKMIN MERIDIEM? ZONE?",
         "at? HOUR CLOCKDIR MINUTE of minute_noun MERIDIEM? ZONE?",
         "at? HOUR oclock MERIDIEM? ZONE?",
         "at? HOUR MERIDIEM ZONE?"
@@ -82,7 +82,7 @@
     }
   },
   "conventions": {
-    "week_start": "monday",
+    "meridiem_on_result": true, "toward_hour_12h": true, "week_start": "monday",
     "dmy": true,
     "hemisphere": null,
     "prefer_future": true,
