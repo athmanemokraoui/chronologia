@@ -194,7 +194,7 @@ TOKENIZER_KEYS: FrozenSet[str] = frozenset({"split_contractions", "ordinal_dot",
                                           "dotted_clock", "dotted_clock_cued"})
 CONVENTION_KEYS: FrozenSet[str] = frozenset({
     "week_start", "dmy", "hemisphere", "prefer_future", "bare_half_to",
-    "bare_quarter_to", "toward_hour_12h", "bare_half_past",
+    "bare_quarter_to", "toward_hour_12h", "bare_half_past", "meridiem_on_result",
     "bare_quarter_past", "weekend_start", "night_pm_floor",
     "daypart_proper_noun_guard", "bare_daypart_initial", "since_directional",
     "bare_at_markers", "lone_twelve_noon", "clock_word_24h",
